@@ -1,0 +1,68 @@
+[
+  { "id": 1, "name": "Apple iPhone 15", "price": 79999, "category": "Electronics", "image": "https://m.media-amazon.com/images/I/71d7rfSl0wL.jpg" },
+  { "id": 2, "name": "Samsung Galaxy S23", "price": 69999, "category": "Electronics", "image": "https://api.samsungmobilepress.com/api/v1/file/2564BC1794572CD626CE26E5DDA1E0D76A8870D7C5A95DF6D9764C574F1F118B976C17C3441F9082E252D8F42F5B57DA42BFDD4A1003483E3270CCA6F33B6FA92A62B5647FAE9249DEF2D5F5945D0BC9905CD098BBEE716D1170C0EAC3FA2D9D10C2B825AEC2B8065333E9A7AE380D3EB1445098FB06B47884147736CB6E334E" },
+  { "id": 3, "name": "OnePlus Nord CE 3", "price": 25999, "category": "Electronics", "image": "https://media.tatacroma.com/Croma%20Assets/Communication/Mobiles/Images/275686_qmnwi6.png" },
+  { "id": 4, "name": "boAt Rockerz 650 Pro Wireless Headphones", "price": 2999, "category": "Electronics", "image": "https://m.media-amazon.com/images/I/61-XNG5lPBL.jpg" },
+  { "id": 5, "name": "Sony WH-1000XM5 Noise Cancelling Headphones", "price": 29999, "category": "Electronics", "image": "https://m.media-amazon.com/images/I/61oUbsHuWuL.jpg" },
+  { "id": 6, "name": "Logitech G502 Hero Gaming Mouse", "price": 4999, "category": "Electronics", "image": "https://resource.logitechg.com/w_544,h_466,ar_7:6,c_pad,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/gaming/en/non-braid/hyjal-g502-hero/2025/g502-hero-mouse-top-angle-gallery-1.png" },
+  { "id": 7, "name": "Apple Watch Series 9", "price": 41999, "category": "Electronics", "image": "https://iplanet.one/cdn/shop/files/Apple_Watch_Series_9_LTE_45mm_Midnight_Aluminium_Midnight_Sport_Band_PDP_Image_Position-1__en-IN.jpg?v=1698865664&width=1445" },
+  { "id": 8, "name": "Noise ColorFit Pro Smartwatch", "price": 3499, "category": "Electronics", "image": "https://www.gonoise.com/cdn/shop/files/Artboard_17_pro6max.webp?v=1763618903" },
+
+  { "id": 9, "name": "Nike Air Max Running Shoes", "price": 8999, "category": "Fashion", "image": "https://m.media-amazon.com/images/I/61enWtztGtL._AC_SX569_.jpg" },
+  { "id": 10, "name": "Adidas Ultraboost Shoes", "price": 12999, "category": "Fashion", "image": "https://assets.adidas.com/images/c_fill,g_auto,w_1200,h_630,f_auto,q_auto/w_600,f_auto,q_auto/778d1c14b94648c18a79e4db3915b78d_9366/Ultraboost_5_Shoes_Black_JH9633_01_standard.jpg" },
+  { "id": 11, "name": "Levi's Slim Fit Jeans", "price": 2499, "category": "Fashion", "image": "https://levi.in/cdn/shop/files/A70870358_01_Styleshot.jpg?v=1772784414" },
+  { "id": 12, "name": "Zara Denim Jacket", "price": 3999, "category": "Fashion", "image": "https://static.zara.net/assets/public/f157/ee32/f13747779a69/243a32c0738f/08062470427-a1/08062470427-a1.jpg?ts=1771403677809&w=253" },
+  { "id": 13, "name": "H&M Cotton T-Shirt", "price": 1499, "category": "Fashion", "image": "https://image.hm.com/assets/hm/d9/9e/d99e8ad37ea94cb8c01abb821c8b16d739763ba7.jpg?imwidth=2160" },
+  { "id": 14, "name": "Puma Track Pants", "price": 1999, "category": "Fashion", "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_600,h_600/global/607095/02/mod01/fnd/IND/fmt/png/Men's-Cricket-Woven-Pants" },
+
+  { "id": 15, "name": "Wildcraft Backpack 45L", "price": 2299, "category": "Accessories", "image": "https://wildcraft.com/media/catalog/product/1/_/1_2760.jpg?width=960" },
+  { "id": 16, "name": "Ray-Ban Aviator Sunglasses", "price": 6999, "category": "Accessories", "image": "https://india.ray-ban.com/media/catalog/product/cache/9198bde1d0eff71feec5e39d680e88c5/0/r/0rb3025i_001_57_030a_new.png" },
+  { "id": 17, "name": "Fastrack Analog Watch", "price": 1999, "category": "Accessories", "image": "https://m.media-amazon.com/images/I/71lYjuO+OlL._SL1500_.jpg" },
+  { "id": 18, "name": "Skybags Travel Duffel Bag", "price": 1799, "category": "Accessories", "image": "https://m.media-amazon.com/images/I/61W6KYBXvzL._SL1080_.jpg" },
+
+  { "id": 19, "name": "HP Pavilion Laptop", "price": 58999, "category": "Electronics", "image": "https://neuralsystemsindia.com/wp-content/uploads/2023/10/download-346.jpg" },
+  { "id": 20, "name": "Dell Inspiron Laptop", "price": 52999, "category": "Electronics", "image": "https://images-cdn.ubuy.co.in/6355bd41bc285e3d6a44bc57-dell-inspiron-15-15-6-inch-hd-laptop-pc.jpg" },
+  { "id": 21, "name": "Asus ROG Gaming Laptop", "price": 99999, "category": "Electronics", "image": "https://dlcdnwebimgs.asus.com/gain/0A9C172B-6ACB-4C9F-BC29-D5219D513D4A" },
+
+  { "id": 22, "name": "Prestige Induction Cooktop", "price": 2499, "category": "Home", "image": "https://m.media-amazon.com/images/I/81z6RfbuUcL.jpg" },
+  { "id": 23, "name": "Philips Air Fryer", "price": 8999, "category": "Home", "image": "https://kitchenmart.co.in/cdn/shop/products/philips-hd9216-43-airfryer-with-rapid-air-technology-for-healthy-cooking-baking-and-grilling-8710103840060-philips-air-fryer-hd9216-43-black-10495-17594035798170_600x.jpg?v=1607744129" },
+  { "id": 24, "name": "Milton Water Bottle", "price": 799, "category": "Home", "image": "https://www.milton.in/cdn/shop/files/61iSkhI6SzL._SL1500_1d4f3cd0-cd91-4955-a373-80ee0a6fcb24.jpg?v=1764937854&width=1500" },
+
+  { "id": 25, "name": "L'Oreal Face Serum", "price": 899, "category": "Beauty", "image": "https://m.media-amazon.com/images/I/51dyKxcQAaL.jpg" },
+  { "id": 26, "name": "Nivea Men Face Wash", "price": 299, "category": "Beauty", "image": "https://m.media-amazon.com/images/I/61ZerVCUCPL.jpg" },
+  { "id": 27, "name": "Mamaearth Moisturizer", "price": 499, "category": "Beauty", "image": "https://images.mamaearth.in/catalog/product/t/e/tea-tree-oil-moisturizer_white_bg.jpg?format=auto&height=600" },
+
+  { "id": 28, "name": "Decathlon Yoga Mat", "price": 999, "category": "Sports", "image": "https://contents.mediadecathlon.com/p2939822/583450201f8b8586ae927c3401603bcc/p2939822.jpg" },
+  { "id": 29, "name": "Nivia Football", "price": 699, "category": "Sports", "image": "https://www.niviasports.com/cdn/shop/files/2B0A9213_-_1st_Image.jpg?v=1723890373" },
+  { "id": 30, "name": "Cosco Cricket Bat", "price": 1999, "category": "Sports", "image": "https://m.media-amazon.com/images/I/71tztbq8wSL.jpg" },
+
+  { "id": 31, "name": "Amazon Echo Dot", "price": 5499, "category": "Electronics", "image": "https://5.imimg.com/data5/NE/JM/MY-23727919/deal-get-two-amazon-echo-dots-3rd-gen-for-50.jpg" },
+  { "id": 32, "name": "Mi Smart TV", "price": 13999, "category": "Electronics", "image": "https://global.appmifile.com/v1/MI_18455B3E4DA706226CF7535A58E875F0267/pms_1520419119.35417502.png" },
+
+  { "id": 33, "name": "Wooden Study Table", "price": 4999, "category": "Home", "image": "https://m.media-amazon.com/images/I/71ky-SM5TFL.jpg" },
+  { "id": 34, "name": "Office Ergonomic Chair", "price": 6999, "category": "Home", "image": "https://m.media-amazon.com/images/I/71ClGjocCKL.AC_SX500.jpg" },
+
+  { "id": 35, "name": "Casio Digital Watch", "price": 2999, "category": "Accessories", "image": "https://www.casio.com/content/dam/casio/product-info/locales/in/en/timepiece/product/watch/A/AE/AE1/ae-1200whl-5av/assets/AE-1200WHL-5AV.png.transform/main-visual-sp/image.png" },
+  { "id": 36, "name": "Titan Leather Belt", "price": 1299, "category": "Accessories", "image": "https://m.media-amazon.com/images/I/41uAI1kUGAL._AC_UY1100_.jpg" },
+
+  { "id": 37, "name": "Under Armour Gym T-Shirt", "price": 1799, "category": "Fashion", "image": "https://assets.myntassets.com/w_360,q_50,,dpr_2,fl_progressive,f_webp/assets/images/14648100/2022/4/4/95a8f003-8412-493c-b06f-50373c4d91891649071403138-UA-HG-Armour-Comp-SS-5511649071402956-1.jpg" },
+  { "id": 38, "name": "Reebok Training Shorts", "price": 1499, "category": "Fashion", "image": "https://imagescdn.reebok.in/img/app/product/4/40087546-22202591.jpg" },
+
+  { "id": 39, "name": "boAt Airdopes Earbuds", "price": 1299, "category": "Electronics", "image": "https://m.media-amazon.com/images/I/61kReoWGtHL.jpg" },
+  { "id": 40, "name": "JBL Flip Bluetooth Speaker", "price": 8999, "category": "Electronics", "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1wWET_b7QQFwD4SQNPQm5N_l7JXtodJ05VQ&s" },
+
+  { "id": 41, "name": "Kitchen Knife Set", "price": 1299, "category": "Home", "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMmuQQIa_RPhJ1SwS5EMLzZJiU_2egogaJbQ&s" },
+  { "id": 42, "name": "Ceramic Dinner Set", "price": 3999, "category": "Home", "image": "https://eyaas.in/cdn/shop/products/IMG_0347.jpg?v=1747978508" },
+
+  { "id": 43, "name": "Lakme Lipstick", "price": 499, "category": "Beauty", "image": "https://www.lakmesalon.in/cdn/shop/files/29664_H-8901030974052.jpg?v=1699358748&width=1946" },
+  { "id": 44, "name": "Maybelline Foundation", "price": 599, "category": "Beauty", "image": "https://assets.ajio.com/medias/sys_master/root/20250529/Nund/6838664755340d4b4f6c7728/-473Wx593H-4944737360-329naturalmattefinish-MODEL.jpg" },
+
+  { "id": 45, "name": "Yonex Badminton Racket", "price": 1999, "category": "Sports", "image": "https://sppartos.com/cdn/shop/files/yonex_nanoflare_speed_7_black_orange._1_grande.jpg?v=1725705655" },
+  { "id": 46, "name": "Skipping Rope", "price": 299, "category": "Sports", "image": "https://www.lifelinefitness.in/wp-content/uploads/2024/02/Skipping-Rope-1-1.webp" },
+
+  { "id": 47, "name": "Lenovo Tablet", "price": 14999, "category": "Electronics", "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFmoCouCpASJm3A_qLj6cY0uNuW3AqNf76aA&s" },
+  { "id": 48, "name": "Canon DSLR Camera", "price": 39999, "category": "Electronics", "image": "https://in.canon/media/image/2025/11/03/d2ea5757193744b0815f79b274cba5b3_EOS+R6+Mark+III+w+RF24-105mm+F4L+IS+USM+Front+Slant.png" },
+
+  { "id": 49, "name": "Travel Suitcase", "price": 3499, "category": "Accessories", "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrXCx-3euVSvAIpHYCpZGU-B-WtFCraZp6Bw&s" },
+  { "id": 50, "name": "Leather Wallet", "price": 999, "category": "Accessories", "image": "https://m.media-amazon.com/images/I/41Nz1CbvrbL._AC_SR290,290_.jpg" }
+]
